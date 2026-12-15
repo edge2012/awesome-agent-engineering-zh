@@ -58,11 +58,21 @@
 
 ## 2. 框架与基础设施
 
+### Harness（执行环境）
+
+2026 年 harness 已经是一个独立的东西：同一个模型，换一层 harness，任务完成率和成本就不一样。
+
+- [Agent Harness Engineering](https://www.deeplearning.ai/courses/agent-harness-engineering) — 用代码包住 LLM 的执行循环 / 入门 / 1 小时，讲清 loop、guardrails、memory
+- [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) — 插件化 agent runtime（29 万星）/ 平台团队 / 换 harness 会改变完成率与成本
+- [OpenWorker Harness SDK](https://github.com/andrewyng/openworker) — 现成的 harness SDK / 应用开发者 / 先跑通一个文件整理 agent
+- [Deep Agents](https://github.com/langchain-ai/deepagents) — 搭建执行环境（harness） / 长任务开发者 / 先限制文件访问
+
+### 框架
+
 - [LangGraph](https://github.com/langchain-ai/langgraph) — 中断后恢复 / 长任务团队 / 单次调用无需建图
 - [Spring AI](https://github.com/spring-projects/spring-ai) — 接入模型 / Spring 团队 / 保持事务边界
 - [中文] [Dify](https://docs.dify.ai/zh-hans) — 联调知识库 / 产品团队 / 适合先验证问法
 - [n8n](https://github.com/n8n-io/n8n) — 串接业务系统 / 自动化团队 / 固定流程优先用它
-- [Deep Agents](https://github.com/langchain-ai/deepagents) — 搭建执行环境（harness） / 长任务开发者 / 先限制文件访问
 - [OpenHands](https://github.com/OpenHands/OpenHands) — 执行代码任务 / 研发平台 / 先隔离运行环境
 
 ## 3. 真实上线案例（非 demo）
