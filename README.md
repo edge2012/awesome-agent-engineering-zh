@@ -92,3 +92,9 @@
 - [中文] [零基础](roadmap.md#beginner) — 做首个流程 / 新人 / 先跑通无模型版本
 - [中文] [共同练习](roadmap.md#exercise) — 选练手题 / 所有人 / 同题比较三种方案
 - [中文] [上线验收](roadmap.md#release) — 判断能否放量 / 负责人 / 先演练失败
+
+---
+
+## 相关
+
+- [buildlog](https://edge2012.github.io/buildlog/) — 实践记录：产品、工具与基础设施
